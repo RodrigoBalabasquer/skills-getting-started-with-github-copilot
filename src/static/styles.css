@@ -114,6 +114,41 @@ button:hover {
   border-radius: 4px;
 }
 
+/* participants list styles */
+.participants-section {
+  margin-top: 10px;
+}
+
+.participants-list {
+  list-style: none;
+  margin-top: 5px;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.participants-list li {
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.participant-delete {
+  cursor: pointer;
+  color: #c62828;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.participant-delete:hover {
+  color: #900;
+}
+
+.no-participants {
+  font-style: italic;
+  color: #666;
+}
+
 .success {
   background-color: #e8f5e9;
   color: #2e7d32;
